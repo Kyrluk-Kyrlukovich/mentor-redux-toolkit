@@ -1,0 +1,55 @@
+/* UserList.module.css */
+.userList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 480px;
+}
+
+.userListItem {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    border-bottom: 1px solid #e0e0e0;
+    transition: background-color 0.2s;
+}
+
+.userListItem:hover {
+    background-color: #f9f9f9;
+}
+
+.userListAvatar {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    background-color: #1976d2;
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.userListInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.userListName {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+}
+
+.userListEmail {
+    font-size: 14px;
+    color: #1976d2;
+    text-decoration: none;
+    margin-top: 2px;
+}
+
+.userListEmail:hover {
+    text-decoration: underline;
+}
